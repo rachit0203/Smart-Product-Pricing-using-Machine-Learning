@@ -1,7 +1,7 @@
 ML Challenge 2025: Smart Product Pricing Solution
 
 Team Name: ML_Hustler
-Team Members: Harshit Maurya, Abhishek Patel, Rachit Mishra
+Team Members: Rachit Mishra, Harshit Maurya, Abhishek Patel 
 Submission Date: 12 oct 2025
 
 1. Executive Summary
